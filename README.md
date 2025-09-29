@@ -5,7 +5,7 @@ A simple Streamlit dashboard showing **Canadian population** by province/territo
 **Live Data Source:** [Statistics Canada](https://www150.statcan.gc.ca/t1/tbl1/en/tv.action?pid=1710000901)  
 **CSV used in app:** Raw file hosted on the course repo (read at runtime).
 
-## 🚀 Run locally
+##  Run locally
 
 ```bash
 # (optional) create and activate a virtual env
@@ -16,7 +16,7 @@ pip install -r requirements.txt
 streamlit run main.py
 ```
 
-## 🌐 Deploy on Render
+##  Deploy on Render
 
 1. **Create a `requirements.txt`**  
     Ensure all dependencies are listed.
@@ -41,7 +41,7 @@ streamlit run main.py
 
 5. **Access your deployed app via the provided Render URL.**
 
-## 📁 Project Structure
+##  Project Structure
 
 ```
 ├── main.py
@@ -51,7 +51,11 @@ streamlit run main.py
      └── population.csv
 ```
 
-## 📝 Notes
+##  Live Demo
+The app is deployed on Render: [View Dashboard](https://12-dashboard-capstone.onrender.com)
+
+
+##  Notes
 
 - Make sure your data file is accessible to the app.
 - For public deployment, avoid hardcoding secrets or credentials.
